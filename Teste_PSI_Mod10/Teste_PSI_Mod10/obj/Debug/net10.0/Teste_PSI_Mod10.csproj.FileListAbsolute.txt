@@ -1,0 +1,15 @@
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\bin\Debug\net10.0\Teste_PSI_Mod10.exe
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\bin\Debug\net10.0\Teste_PSI_Mod10.deps.json
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\bin\Debug\net10.0\Teste_PSI_Mod10.runtimeconfig.json
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\bin\Debug\net10.0\Teste_PSI_Mod10.dll
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\bin\Debug\net10.0\Teste_PSI_Mod10.pdb
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.AssemblyInfoInputs.cache
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.AssemblyInfo.cs
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.csproj.CoreCompileInputs.cache
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.dll
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\refint\Teste_PSI_Mod10.dll
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.pdb
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PSI_Mod10.genruntimeconfig.cache
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\ref\Teste_PSI_Mod10.dll
+C:\Users\guilh\Desktop\PSI\CSharp\Teste_PSI_Mod10\Teste_PSI_Mod10\obj\Debug\net10.0\Teste_PS.D62C7CF8.Up2Date

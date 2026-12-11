@@ -1,0 +1,15 @@
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\bin\Debug\net10.0\ExercicioPropostoAula.exe
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\bin\Debug\net10.0\ExercicioPropostoAula.deps.json
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\bin\Debug\net10.0\ExercicioPropostoAula.runtimeconfig.json
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\bin\Debug\net10.0\ExercicioPropostoAula.dll
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\bin\Debug\net10.0\ExercicioPropostoAula.pdb
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.AssemblyInfoInputs.cache
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.AssemblyInfo.cs
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.csproj.CoreCompileInputs.cache
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.dll
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\refint\ExercicioPropostoAula.dll
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.pdb
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ExercicioPropostoAula.genruntimeconfig.cache
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\ref\ExercicioPropostoAula.dll
+C:\Users\guilh\Desktop\PSI\CSharp\ExercicioPropostoAula\ExercicioPropostoAula\obj\Debug\net10.0\Exercici.FB5E2899.Up2Date

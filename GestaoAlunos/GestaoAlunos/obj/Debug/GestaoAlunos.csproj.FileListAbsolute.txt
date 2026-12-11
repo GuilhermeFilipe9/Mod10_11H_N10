@@ -1,0 +1,11 @@
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\bin\Debug\GestaoAlunos.exe.config
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\bin\Debug\GestaoAlunos.exe
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\bin\Debug\GestaoAlunos.pdb
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.csproj.AssemblyReference.cache
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.Form1.resources
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.Properties.Resources.resources
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.csproj.GenerateResource.cache
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.csproj.CoreCompileInputs.cache
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.exe
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.pdb
+C:\Users\guilh\Desktop\PSI\CSharp\GestaoAlunos\GestaoAlunos\obj\Debug\GestaoAlunos.AdicionarEditar.resources

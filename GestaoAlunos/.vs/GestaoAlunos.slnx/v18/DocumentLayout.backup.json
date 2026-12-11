@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|c:\\users\\guilh\\desktop\\psi\\csharp\\gestaoalunos\\gestaoalunos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|solutionrelative:gestaoalunos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\gestaoalunos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|solutionrelative:gestaoalunos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\gestaoalunos\\adicionareditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|solutionrelative:gestaoalunos\\adicionareditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\gestaoalunos\\alunos.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|solutionrelative:gestaoalunos\\alunos.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\gestaoalunos\\adicionareditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|solutionrelative:gestaoalunos\\adicionareditar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\gestaoalunos\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1C2B304-70DE-4C26-9DC2-7DAA44385E95}|GestaoAlunos\\GestaoAlunos.csproj|solutionrelative:gestaoalunos\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdicionarEditar.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\AdicionarEditar.cs",
+              "RelativeDocumentMoniker": "GestaoAlunos\\AdicionarEditar.cs",
+              "ToolTip": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\AdicionarEditar.cs [Design]",
+              "RelativeToolTip": "GestaoAlunos\\AdicionarEditar.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:25:42.254Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\Aluno.cs",
+              "RelativeDocumentMoniker": "GestaoAlunos\\Aluno.cs",
+              "ToolTip": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\Aluno.cs",
+              "RelativeToolTip": "GestaoAlunos\\Aluno.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwF8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T11:13:51.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\Form1.cs",
+              "RelativeDocumentMoniker": "GestaoAlunos\\Form1.cs",
+              "ToolTip": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\Form1.cs",
+              "RelativeToolTip": "GestaoAlunos\\Form1.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAuwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T11:12:43.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdicionarEditar.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\AdicionarEditar.cs",
+              "RelativeDocumentMoniker": "GestaoAlunos\\AdicionarEditar.cs",
+              "ToolTip": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\AdicionarEditar.cs",
+              "RelativeToolTip": "GestaoAlunos\\AdicionarEditar.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwGYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T17:35:16.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "alunos.csv",
+              "DocumentMoniker": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\alunos.csv",
+              "RelativeDocumentMoniker": "GestaoAlunos\\alunos.csv",
+              "ToolTip": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\alunos.csv",
+              "RelativeToolTip": "GestaoAlunos\\alunos.csv",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",
+              "WhenOpened": "2026-11-30T12:09:24.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\Form1.cs",
+              "RelativeDocumentMoniker": "GestaoAlunos\\Form1.cs",
+              "ToolTip": "C:\\Users\\guilh\\Desktop\\PSI\\CSharp\\GestaoAlunos\\GestaoAlunos\\Form1.cs [Design]",
+              "RelativeToolTip": "GestaoAlunos\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T11:12:29.347Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
